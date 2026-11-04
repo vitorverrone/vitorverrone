@@ -30,7 +30,31 @@ const vitor = {
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+<div align="center">
+
+### 🎓 Nina — AI English Tutor
+
+An AI English tutor for Portuguese and Spanish speakers. Take a CEFR placement test, then learn through a chat tutor (grammar lessons and situational roleplay), IELTS-style writing feedback, spaced-repetition review and promotion exams to unlock the next level.
+
+<a href="https://english-tutor-web-tawny.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+
+<img src="assets/nina-english-tutor/home.png" width="290" alt="Dashboard with streak, reviews due and recurring errors" />
+<img src="assets/nina-english-tutor/topics.png" width="290" alt="Suggested topics with CEFR levels and progress" />
+<img src="assets/nina-english-tutor/chat.png" width="290" alt="Chat with Nina and grammar reference" />
+
+</div>
+
+**Built with:** Next.js (SSR) · React · TypeScript · Tailwind CSS · NestJS · Prisma · PostgreSQL · Vercel AI SDK (Gemini → Groq → OpenAI fallback) · Turborepo · Docker · Jest
+
+**Highlights:** AI tutor with grammar and roleplay modes · structured output (Zod) to extract mistakes, vocabulary and cultural notes each turn · SM-2 spaced-repetition review · IELTS-style writing feedback · CEFR promotion exams · speech input and playback via Web Speech API · bilingual interface (PT/EN)
+
+<br />
+
+---
+
+<br />
 
 <div align="center">
 
