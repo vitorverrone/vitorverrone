@@ -70,7 +70,7 @@ A short-session roguelike card game for mobile (3–8 min runs). Build card comb
 <img src="assets/combo-forge/home.png" width="180" alt="Home screen" />
 <img src="assets/combo-forge/game.png" width="180" alt="Gameplay" />
 <img src="assets/combo-forge/forge.png" width="180" alt="Forge screen" />
-<img src="assets/combo-forge/collection.png" width="180" alt="Card collection" />
+<img src="assets/combo-forge/collection.png" width="180" alt="Achievements" />
 
 </div>
 
